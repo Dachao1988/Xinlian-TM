@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>淄博芯联医疗科技有限公司</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0f4c81', // 医疗深蓝主色
+            secondary: '#f0f6fc',
+            grayMed: '#667085'
+          },
+          fontFamily: {
+            sans: ['"Noto Sans SC"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .scroll-smooth {
+        scroll-behavior: smooth;
+      }
+      .text-balance {
+        text-wrap: balance;
+      }
+    }
+    html {
+      scroll-behavior: smooth;
+      /* 固定导航高度补偿，避免锚点跳转后标题被导航遮挡 */
+      scroll-padding-top: 88px;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-800 font-sans">
+  <!-- 顶部导航栏 -->
+  <header class="fixed w-full bg-white/95 shadow-sm z-50">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <!-- Logo位置，后续替换图片 -->
+      <a href="#home" class="text-xl font-bold text-primary">淄博芯联医疗</a>
+      <nav class="hidden md:flex gap-8">
+        <a href="#home" class="hover:text-primary transition-colors">首页</a>
+        <a href="#about" class="hover:text-primary transition-colors">关于我们</a>
+        <a href="#product" class="hover:text-primary transition-colors">产品展示</a>
+        <a href="product-detail.html" class="hover:text-primary transition-colors">产品详情</a>
+        <a href="#patent" class="hover:text-primary transition-colors">专利资质</a>
+        <a href="#contact" class="hover:text-primary transition-colors">联系我们</a>
+      </nav>
+      <!-- 移动端菜单按钮（简单版） -->
+      <button id="menuBtn" class="md:hidden text-xl">
+        <i class="fa fa-bars"></i>
+      </button>
+    </div>
+    <!-- 移动端下拉菜单 -->
+    <div id="mobileMenu" class="hidden md:hidden border-t">
+      <div class="container mx-auto px-4 py-3 flex flex-col gap-4">
+        <a href="#home" class="py-1 hover:text-primary">首页</a>
+        <a href="#about" class="py-1 hover:text-primary">关于我们</a>
+        <a href="#product" class="py-1 hover:text-primary">产品展示</a>
+        <a href="product-detail.html" class="py-1 hover:text-primary">产品详情</a>
+        <a href="#patent" class="py-1 hover:text-primary">专利资质</a>
+        <a href="#contact" class="py-1 hover:text-primary">联系我们</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 首屏Banner #home -->
+  <section id="home" class="pt-24 md:pt-32 pb-20 bg-secondary">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
+      <div class="md:w-1/2">
+        <h1 class="text-[clamp(2rem,4vw,3rem)] font-bold text-primary leading-tight">
+          淄博芯联医疗科技有限公司
+        </h1>
+        <p class="mt-4 text-lg md:text-xl text-grayMed text-balance">
+          专注静配中心智能配药设备研发制造，让配药更高效、医护更安全
+        </p>
+        <div class="mt-8 flex gap-4 flex-wrap">
+          <a href="#product" class="bg-primary text-white px-6 py-3 rounded hover:bg-[#0c3c68] transition">查看产品</a>
+          <a href="#contact" class="border border-primary text-primary px-6 py-3 rounded hover:bg-primary hover:text-white transition">联系我们</a>
+        </div>
+      </div>
+      <!-- Banner背景/主图位置【在这里替换首屏大图，16:9横图】 -->
+      <div class="md:w-1/2">
+        <img src="images/banner.jpg" alt="手持式电动溶药仪" class="w-full h-64 md:h-80 object-cover rounded-lg">
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我们 #about -->
+  <section id="about" class="py-20">
+    <div class="container mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-bold text-primary text-center">关于我们</h2>
+      <div class="mt-12 flex flex-col md:flex-row gap-10 items-center">
+        <!-- 关于我们配图【研发/工作室实拍图位置】 -->
+        <div class="md:w-1/2">
+          <img src="images/about.jpg" alt="研发场景" class="w-full h-60 object-cover rounded-lg">
+        </div>
+        <div class="md:w-1/2">
+          <p class="text-gray-700 leading-relaxed">
+            淄博芯联医疗科技有限公司，坐落于山东淄博，是专注于静脉用药调配中心设备研发与生产的医疗科技企业。
+          </p>
+          <p class="mt-4 text-gray-700 leading-relaxed">
+            我们聚焦静配场景痛点，以工程创新赋能临床配药工作，坚持兼容医院现有耗材，用低改造成本的方案，助力医疗机构实现配药流程智能化升级。我们持续打磨稳定易用的医疗设备，为临床提供安全、高效的配药解决方案，守护医护、惠及患者。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品展示 #product -->
+  <section id="product" class="py-20 bg-secondary">
+    <div class="container mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-bold text-primary text-center">产品展示</h2>
+      <div class="mt-12 max-w-3xl mx-auto bg-white rounded-xl shadow p-6 md:p-8">
+        <div class="flex flex-col md:flex-row gap-8">
+          <!-- 产品主图【手持式电动溶药仪主图】 -->
+          <div class="md:w-1/2">
+            <img src="images/product-main.png" alt="手持式电动溶药仪整机" class="w-full aspect-[3/4] object-contain rounded-lg">
+          </div>
+          <div class="md:w-1/2">
+            <h3 class="text-xl font-bold text-primary">手持式电动溶药仪（电动配药器）</h3>
+            <ul class="mt-6 space-y-3">
+              <li class="flex items-start">
+                <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                <span>耗材兼容：适配医院现有常规注射器、溶药器，无需更换原有耗材，改造成本低</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                <span>降本减负：替代反复手动推拉配药，大幅降低医护劳损类职业病风险</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                <span>简单易用：上手门槛低，操作直观，设备耐用稳定，适配医院高频使用场景</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                <span>精准可控：提升配药操作一致性，优化静配工作流程，提高配药准确性</span>
+              </li>
+            </ul>
+            <div class="mt-6">
+              <a href="product-detail.html" class="inline-block bg-primary text-white px-5 py-2 rounded hover:bg-[#0c3c68] transition">查看完整产品详情</a>
+            </div>
+          </div>
+        </div>
+        <!-- 产品细节图区域 -->
+        <div class="mt-8 grid grid-cols-3 gap-3">
+          <img src="images/product-detail-1.jpg" alt="产品细节1" class="w-full aspect-[3/4] object-cover rounded">
+          <img src="images/product-detail-2.jpg" alt="产品细节2" class="w-full aspect-[3/4] object-cover rounded">
+          <img src="images/product-detail-3.jpg" alt="产品细节3" class="w-full aspect-[3/4] object-cover rounded">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专利资质板块 #patent 【新增】 -->
+  <section id="patent" class="py-20">
+    <div class="container mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-bold text-primary text-center">专利与知识产权</h2>
+      <p class="text-center text-gray-600 mt-4 max-w-2xl mx-auto">
+        持续深耕静配自动化设备技术，围绕结构设计、驱动控制、耗材适配方向布局专利，保障技术自主创新。
+      </p>
+
+      <!-- 已授权专利 5张 -->
+      <div class="mt-12">
+        <h3 class="text-xl font-semibold text-primary">已授权专利</h3>
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-4 mt-4">
+          <div class="bg-slate-100 rounded-lg p-3 aspect-[3/4] flex flex-col items-center justify-center text-gray-500">
+            <img src="images/patent-1.jpg" alt="专利证书1" class="w-full flex-1 object-contain rounded">
+            <div class="text-xs mt-2 text-center">专利证书1</div>
+          </div>
+          <div class="bg-slate-100 rounded-lg p-3 aspect-[3/4] flex flex-col items-center justify-center text-gray-500">
+            <img src="images/patent-2.jpg" alt="专利证书2" class="w-full flex-1 object-contain rounded">
+            <div class="text-xs mt-2 text-center">专利证书2</div>
+          </div>
+          <div class="bg-slate-100 rounded-lg p-3 aspect-[3/4] flex flex-col items-center justify-center text-gray-500">
+            <img src="images/patent-3.jpg" alt="专利证书3" class="w-full flex-1 object-contain rounded">
+            <div class="text-xs mt-2 text-center">专利证书3</div>
+          </div>
+          <div class="bg-slate-100 rounded-lg p-3 aspect-[3/4] flex flex-col items-center justify-center text-gray-500">
+            <img src="images/patent-4.jpg" alt="专利证书4" class="w-full flex-1 object-contain rounded">
+            <div class="text-xs mt-2 text-center">专利证书4</div>
+          </div>
+          <div class="bg-slate-100 rounded-lg p-3 aspect-[3/4] flex flex-col items-center justify-center text-gray-500">
+            <img src="images/patent-5.jpg" alt="专利证书5" class="w-full flex-1 object-contain rounded">
+            <div class="text-xs mt-2 text-center">专利证书5</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 申请中专利 6张 -->
+      <div class="mt-12">
+        <h3 class="text-xl font-semibold text-primary">专利申请中</h3>
+        <div class="grid grid-cols-2 md:grid-cols-6 gap-4 mt-4">
+          <div class="bg-slate-100 rounded-lg p-3 aspect-[3/4] flex flex-col items-center justify-center text-gray-500">
+            <img src="images/patent-apply-1.jpg" alt="申请专利1" class="w-full flex-1 object-contain rounded">
+            <div class="text-xs mt-2 text-center">申请专利1</div>
+          </div>
+          <div class="bg-slate-100 rounded-lg p-3 aspect-[3/4] flex flex-col items-center justify-center text-gray-500">
+            <img src="images/patent-apply-2.jpg" alt="申请专利2" class="w-full flex-1 object-contain rounded">
+            <div class="text-xs mt-2 text-center">申请专利2</div>
+          </div>
+          <div class="bg-slate-100 rounded-lg p-3 aspect-[3/4] flex flex-col items-center justify-center text-gray-500">
+            <img src="images/patent-apply-3.jpg" alt="申请专利3" class="w-full flex-1 object-contain rounded">
+            <div class="text-xs mt-2 text-center">申请专利3</div>
+          </div>
+          <div class="bg-slate-100 rounded-lg p-3 aspect-[3/4] flex flex-col items-center justify-center text-gray-500">
+            <img src="images/patent-apply-4.jpg" alt="申请专利4" class="w-full flex-1 object-contain rounded">
+            <div class="text-xs mt-2 text-center">申请专利4</div>
+          </div>
+          <div class="bg-slate-100 rounded-lg p-3 aspect-[3/4] flex flex-col items-center justify-center text-gray-500">
+            <img src="images/patent-apply-5.jpg" alt="申请专利5" class="w-full flex-1 object-contain rounded">
+            <div class="text-xs mt-2 text-center">申请专利5</div>
+          </div>
+          <div class="bg-slate-100 rounded-lg p-3 aspect-[3/4] flex flex-col items-center justify-center text-gray-500">
+            <img src="images/patent-apply-6.jpg" alt="申请专利6" class="w-full flex-1 object-contain rounded">
+            <div class="text-xs mt-2 text-center">申请专利6</div>
+          </div>
+        </div>
+        <p class="mt-3 text-sm text-gray-500">注：申请中专利，权利尚在审查阶段，暂未获得授权。</p>
+      </div>
+
+      <!-- 企业资质 -->
+      <div class="mt-12">
+        <h3 class="text-xl font-semibold text-primary">企业资质</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-4 max-w-4xl">
+          <div class="bg-slate-100 rounded-lg p-3">
+            <img src="images/business-license.jpg" alt="营业执照" class="w-full h-64 object-contain rounded">
+            <div class="text-xs mt-2 text-center text-gray-500">营业执照</div>
+          </div>
+          <div class="bg-slate-100 rounded-lg p-3">
+            <img src="images/class2-medical-certificate.jpg" alt="二类医疗器械资质证书" class="w-full h-64 object-contain rounded">
+            <div class="text-xs mt-2 text-center text-gray-500">二类医疗器械资质证书</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系我们 #contact -->
+  <section id="contact" class="py-20 bg-secondary">
+    <div class="container mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-bold text-primary text-center">联系我们</h2>
+      <div class="mt-12 max-w-2xl mx-auto bg-white shadow rounded-xl p-6 md:p-8">
+        <div class="space-y-4 text-lg">
+          <p><span class="font-semibold text-primary">公司名称：</span>淄博芯联医疗科技有限公司</p>
+          <p><span class="font-semibold text-primary">联系邮箱：</span>xl_medtech@163.com</p>
+          <p><span class="font-semibold text-primary">联系电话：</span>13053339868</p>
+        </div>
+        <!-- 静态留言表单（仅展示，无提交后端） -->
+        <div class="mt-10">
+          <h4 class="font-semibold mb-4">在线留言</h4>
+          <div class="grid md:grid-cols-2 gap-4">
+            <input type="text" placeholder="您的姓名" class="border rounded px-4 py-2 focus:outline-primary focus:ring-1 focus:ring-primary">
+            <input type="text" placeholder="联系电话" class="border rounded px-4 py-2 focus:outline-primary focus:ring-1 focus:ring-primary">
+          </div>
+          <textarea placeholder="留言内容" rows="4" class="w-full mt-4 border rounded px-4 py-2 focus:outline-primary focus:ring-1 focus:ring-primary"></textarea>
+          <button class="mt-4 bg-primary text-white px-6 py-2 rounded hover:bg-[#0c3c68] transition">提交留言</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="bg-primary text-white py-8">
+    <div class="container mx-auto px-4 text-center">
+      <p>© 2026 淄博芯联医疗科技有限公司 保留所有权利</p>
+    </div>
+  </footer>
+
+  <!-- 移动端菜单JS -->
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', ()=>{
+      mobileMenu.classList.toggle('hidden');
+    })
+    // 点击移动端导航链接后自动收起菜单
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link=>{
+      link.onclick = ()=> mobileMenu.classList.add('hidden');
+    })
+  </script>
+</body>
+</html>
+<!-- （注：内容由AI生成） -->

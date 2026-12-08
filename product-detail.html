@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>手持式电动溶药仪详情 - 淄博芯联医疗科技</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0f4c81',
+            secondary: '#f0f6fc',
+            grayMed: '#667085'
+          },
+          fontFamily: {
+            sans: ['"Noto Sans SC"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .text-balance {
+        text-wrap: balance;
+      }
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-800 font-sans">
+  <!-- 导航 -->
+  <header class="w-full bg-white/95 shadow-sm z-50">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-xl font-bold text-primary">淄博芯联医疗</a>
+      <nav class="hidden md:flex gap-8">
+        <a href="index.html#home" class="hover:text-primary transition-colors">首页</a>
+        <a href="index.html#about" class="hover:text-primary transition-colors">关于我们</a>
+        <a href="index.html#product" class="hover:text-primary transition-colors">产品展示</a>
+        <a href="product-detail.html" class="text-primary font-semibold" aria-current="page">产品详情</a>
+        <a href="index.html#patent" class="hover:text-primary transition-colors">专利资质</a>
+        <a href="index.html#contact" class="hover:text-primary transition-colors">联系我们</a>
+      </nav>
+      <a href="index.html" class="md:hidden text-primary"><i class="fa fa-arrow-left"></i> 返回首页</a>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 py-12">
+    <!-- 面包屑 -->
+    <div class="text-sm text-gray-500 mb-8">
+      <a href="index.html" class="hover:text-primary">首页</a>
+      <span class="mx-2">/</span>
+      <span class="text-gray-800">手持式电动溶药仪（电动配药器）</span>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-10">
+      <!-- 大图区域：嵌入式视频【手持式电动溶药仪西林瓶作业】 -->
+      <div>
+        <div class="relative w-full aspect-video rounded-lg overflow-hidden bg-black">
+          <iframe
+            class="absolute inset-0 w-full h-full"
+            src="https://player.bilibili.com/player.html?bvid=BV16zWg6fErp&page=1&high_quality=1&danmaku=0&autoplay=0"
+            title="手持式电动溶药仪西林瓶作业"
+            scrolling="no"
+            frameborder="0"
+            framespacing="0"
+            allowfullscreen="true"
+            referrerpolicy="no-referrer"
+          ></iframe>
+        </div>
+        <div class="grid grid-cols-4 gap-2 mt-4">
+          <img src="images/product-detail-1.jpg" alt="产品细节1" class="w-full aspect-[3/4] object-cover rounded">
+          <img src="images/product-detail-2.jpg" alt="产品细节2" class="w-full aspect-[3/4] object-cover rounded">
+          <img src="images/product-detail-3.jpg" alt="产品细节3" class="w-full aspect-[3/4] object-cover rounded">
+          <!-- 细节4：视频说明书（点击跳转 B 站） -->
+          <a href="https://www.bilibili.com/video/BV1RHWj6vEYs/" target="_blank" rel="noopener"
+             class="group relative aspect-[3/4] rounded overflow-hidden bg-slate-800 flex flex-col items-center justify-center text-white"
+             title="手持式电动溶药器使用说明">
+            <i class="fa fa-play-circle text-3xl mb-1 transition-transform group-hover:scale-110"></i>
+            <span class="text-xs">视频说明书</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 产品基础信息 -->
+      <div>
+        <h1 class="text-2xl md:text-3xl font-bold text-primary">手持式电动溶药仪（电动配药器）</h1>
+        <p class="mt-4 text-gray-600">型号：【后续补充型号】</p>
+        <div class="mt-6 space-y-4">
+          <p>本设备专为医院静脉用药调配中心设计，用于药物溶解、抽吸、推注配药作业，替代传统手工反复推拉注射器操作。</p>
+          <p>设备无需医院更换现有采购注射器与溶药耗材，直接兼容医院存量耗材，以最低改造门槛实现配药电动化升级。</p>
+        </div>
+        <div class="mt-8 flex gap-4">
+          <a href="index.html#contact" class="bg-primary text-white px-6 py-3 rounded hover:bg-[#0c3c68] transition">咨询报价与试样</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 详细介绍板块 -->
+    <div class="mt-16">
+      <h2 class="text-xl font-bold text-primary border-l-4 border-primary pl-3">产品介绍</h2>
+      <div class="mt-6 text-gray-700 leading-relaxed space-y-4">
+        <p>手持式电动溶药仪，是面向静配中心场景开发的专用电动配药设备。静配中心配药工作量大、长时间重复推拉注射器，极易造成腱鞘炎、腕关节劳损等医护职业病。本产品通过电机驱动结构，自动完成药液抽吸、混匀推注动作，显著降低手部重复负荷。</p>
+        <p>产品核心设计思路为<strong>耗材原生兼容</strong>：可对接医院当前在用常规注射器、溶药器，医院无需重新招标、采购专用耗材，直接在原有工作流程上升级，降低科室使用门槛与耗材成本。</p>
+        <p>整机轻量化手持结构，便于医护单手握持操作；操作逻辑简洁直观，培训成本低，短时间即可上手。设备具备稳定的推力、速度控制，配药动作一致性更高，减少人为操作带来的剂量误差，提升配药安全水平。</p>
+      </div>
+    </div>
+
+    <!-- 核心优势 -->
+    <div class="mt-16">
+      <h2 class="text-xl font-bold text-primary border-l-4 border-primary pl-3">核心优势</h2>
+      <div class="mt-6 grid md:grid-cols-2 gap-6">
+        <div class="p-5 bg-secondary rounded-lg">
+          <h3 class="font-semibold text-primary">✅ 兼容原有耗材</h3>
+          <p class="mt-2 text-gray-700">适配医院现有注射器、溶药器，不改变科室现有耗材采购体系。</p>
+        </div>
+        <div class="p-5 bg-secondary rounded-lg">
+          <h3 class="font-semibold text-primary">✅ 减少职业损伤</h3>
+          <p class="mt-2 text-gray-700">电动替代反复手动推拉，降低腕部、手部劳损风险。</p>
+        </div>
+        <div class="p-5 bg-secondary rounded-lg">
+          <h3 class="font-semibold text-primary">✅ 操作简单易上手</h3>
+          <p class="mt-2 text-gray-700">手持式结构，按键简洁，适合静配中心高强度轮班使用。</p>
+        </div>
+        <div class="p-5 bg-secondary rounded-lg">
+          <h3 class="font-semibold text-primary">✅ 配药一致性高</h3>
+          <p class="mt-2 text-gray-700">匀速可控的驱动，减少人工力度差异带来的配药偏差。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 适用场景 -->
+    <div class="mt-16">
+      <h2 class="text-xl font-bold text-primary border-l-4 border-primary pl-3">适用场景</h2>
+      <ul class="mt-6 space-y-2 text-gray-700">
+        <li><i class="fa fa-angle-right text-primary mr-2"></i>医院静脉用药调配中心（PIVAS）常规溶药、配液</li>
+        <li><i class="fa fa-angle-right text-primary mr-2"></i>抗生素、化疗药物等反复抽吸混匀场景</li>
+        <li><i class="fa fa-angle-right text-primary mr-2"></i>临床科室需要批量配药、重复推注药液场景</li>
+      </ul>
+    </div>
+
+    <!-- 参数预留表格，你后面填参数 -->
+    <div class="mt-16">
+      <h2 class="text-xl font-bold text-primary border-l-4 border-primary pl-3">技术参数（待补充）</h2>
+      <div class="mt-6 overflow-x-auto">
+        <table class="w-full border-collapse">
+          <thead>
+            <tr class="bg-secondary">
+              <th scope="col" class="border px-4 py-2 font-semibold text-left">项目</th>
+              <th scope="col" class="border px-4 py-2 font-semibold text-left">参数</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="border px-4 py-2">整机重量</td>
+              <td class="border px-4 py-2">——</td>
+            </tr>
+            <tr class="bg-secondary">
+              <td class="border px-4 py-2">供电方式</td>
+              <td class="border px-4 py-2">——</td>
+            </tr>
+            <tr>
+              <td class="border px-4 py-2">适配注射器规格</td>
+              <td class="border px-4 py-2">——</td>
+            </tr>
+            <tr class="bg-secondary">
+              <td class="border px-4 py-2">推力 / 速度调节</td>
+              <td class="border px-4 py-2">——</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- 注意事项 -->
+    <div class="mt-16 p-5 bg-amber-50 rounded-lg border border-amber-200">
+      <h3 class="font-semibold text-amber-700">温馨提示</h3>
+      <p class="mt-2 text-amber-800 text-sm">本产品目前状态以实际注册进度为准，仅供医疗机构技术交流、试样评估使用，最终上市以医疗器械注册证为准。</p>
+    </div>
+  </main>
+
+  <footer class="bg-primary text-white py-8 mt-16">
+    <div class="container mx-auto px-4 text-center">
+      <p>© 2026 淄博芯联医疗科技有限公司 保留所有权利</p>
+    </div>
+  </footer>
+</body>
+</html>
+<!-- （注：内容由AI生成） -->
