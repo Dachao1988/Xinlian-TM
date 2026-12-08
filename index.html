@@ -44,18 +44,25 @@
     <div class="container mx-auto px-4 py-4 flex justify-between items-center">
       <!-- Logo位置，后续替换图片 -->
       <a href="#home" class="text-xl font-bold text-primary">淄博芯联医疗</a>
-      <nav class="hidden md:flex gap-8">
-        <a href="#home" class="hover:text-primary transition-colors">首页</a>
-        <a href="#about" class="hover:text-primary transition-colors">关于我们</a>
-        <a href="#product" class="hover:text-primary transition-colors">产品展示</a>
-        <a href="product-detail.html" class="hover:text-primary transition-colors">产品详情</a>
-        <a href="#patent" class="hover:text-primary transition-colors">专利资质</a>
-        <a href="#contact" class="hover:text-primary transition-colors">联系我们</a>
-      </nav>
-      <!-- 移动端菜单按钮（简单版） -->
-      <button id="menuBtn" class="md:hidden text-xl">
-        <i class="fa fa-bars"></i>
-      </button>
+      <div class="flex items-center gap-6">
+        <nav class="hidden md:flex gap-8">
+          <a href="#home" class="hover:text-primary transition-colors">首页</a>
+          <a href="#about" class="hover:text-primary transition-colors">关于我们</a>
+          <a href="#product" class="hover:text-primary transition-colors">产品展示</a>
+          <a href="product-detail.html" class="hover:text-primary transition-colors">产品详情</a>
+          <a href="#patent" class="hover:text-primary transition-colors">专利资质</a>
+          <a href="#contact" class="hover:text-primary transition-colors">联系我们</a>
+        </nav>
+        <!-- 语言切换 -->
+        <div class="flex items-center text-sm border border-gray-300 rounded overflow-hidden">
+          <span class="px-3 py-1 bg-primary text-white">中文</span>
+          <a href="index-en.html" class="px-3 py-1 text-gray-600 hover:text-primary transition-colors">English</a>
+        </div>
+        <!-- 移动端菜单按钮（简单版） -->
+        <button id="menuBtn" class="md:hidden text-xl">
+          <i class="fa fa-bars"></i>
+        </button>
+      </div>
     </div>
     <!-- 移动端下拉菜单 -->
     <div id="mobileMenu" class="hidden md:hidden border-t">
